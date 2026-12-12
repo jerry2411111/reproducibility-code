@@ -1,0 +1,113 @@
+{
+ "70m": 0.0003,
+ "160m": 6e-05,
+ "410m": 3e-05,
+ "rule": "max mean tilt-corrected held-out rule following over epochs >= 1.0; tiebreak held-out NLL; Delta never used",
+ "table": {
+  "160m": [
+   {
+    "lr": 0.0002,
+    "epochs": [
+     1.0,
+     1.5,
+     2.0
+    ],
+    "heldout_rule_follow_tc": 0.81625,
+    "heldout_rule_follow": 0.5954166666666667,
+    "heldout_nll": 0.7252313296000162
+   },
+   {
+    "lr": 0.0006,
+    "epochs": [
+     1.0,
+     1.5,
+     2.0
+    ],
+    "heldout_rule_follow_tc": 0.6633333333333333,
+    "heldout_rule_follow": 0.53375,
+    "heldout_nll": 0.7222062548001608
+   },
+   {
+    "lr": 6e-05,
+    "epochs": [
+     1.0,
+     1.5,
+     2.0
+    ],
+    "heldout_rule_follow_tc": 0.8216666666666667,
+    "heldout_rule_follow": 0.5958333333333333,
+    "heldout_nll": 0.8098022739092509
+   }
+  ],
+  "410m": [
+   {
+    "lr": 0.0001,
+    "epochs": [
+     1.0,
+     1.5,
+     2.0
+    ],
+    "heldout_rule_follow_tc": 0.9400000000000001,
+    "heldout_rule_follow": 0.6504166666666666,
+    "heldout_nll": 0.7029116551081339
+   },
+   {
+    "lr": 0.0003,
+    "epochs": [
+     1.0,
+     1.5,
+     2.0
+    ],
+    "heldout_rule_follow_tc": 0.8870833333333333,
+    "heldout_rule_follow": 0.78625,
+    "heldout_nll": 0.7008158365885416
+   },
+   {
+    "lr": 3e-05,
+    "epochs": [
+     1.0,
+     1.5,
+     2.0
+    ],
+    "heldout_rule_follow_tc": 0.9499999999999998,
+    "heldout_rule_follow": 0.7025,
+    "heldout_nll": 0.7110175490379333
+   }
+  ],
+  "70m": [
+   {
+    "lr": 0.0001,
+    "epochs": [
+     1.0,
+     1.5,
+     2.0
+    ],
+    "heldout_rule_follow_tc": 0.74625,
+    "heldout_rule_follow": 0.5645833333333333,
+    "heldout_nll": 0.7297887802124023
+   },
+   {
+    "lr": 0.0003,
+    "epochs": [
+     1.0,
+     1.5,
+     2.0
+    ],
+    "heldout_rule_follow_tc": 0.7766666666666667,
+    "heldout_rule_follow": 0.5525,
+    "heldout_nll": 0.7109101017316183
+   },
+   {
+    "lr": 0.001,
+    "epochs": [
+     1.0,
+     1.5,
+     2.0
+    ],
+    "heldout_rule_follow_tc": 0.5895833333333332,
+    "heldout_rule_follow": 0.51375,
+    "heldout_nll": 0.7466275890668234
+   }
+  ]
+ }
+}

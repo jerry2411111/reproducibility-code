@@ -1,0 +1,57 @@
+{
+ "sizes": [
+  "70m",
+  "160m",
+  "410m"
+ ],
+ "main_seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "main_epochs": 4,
+ "main_result_epoch": 2.0,
+ "batch_size": 32,
+ "warmup_steps": 100,
+ "lr_tuning_seed": 102,
+ "lr_tuning_epochs": 2,
+ "lr_grid": {
+  "70m": [
+   0.0001,
+   0.0003,
+   0.001
+  ],
+  "160m": [
+   6e-05,
+   0.0002,
+   0.0006
+  ],
+  "410m": [
+   3e-05,
+   0.0001,
+   0.0003
+  ]
+ },
+ "main_data": {
+  "n_firms": 5000,
+  "k_levels": [
+   16,
+   32,
+   48,
+   64,
+   80,
+   96,
+   112,
+   128
+  ],
+  "plant_frac": 0.5,
+  "k_link": 4
+ },
+ "micro_batch": {
+  "70m": 32,
+  "160m": 8,
+  "410m": 2
+ }
+}
