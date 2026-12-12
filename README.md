@@ -94,4 +94,8 @@ scripts/                  setup, training driver, corpus rebuild, paper analysis
 paper_data/               summary files behind the paper's numbers and figures
 ```
 
+## License
+
+MIT License, see [`LICENSE`](LICENSE).
+
 Claude (Anthropic) assisted with building the code.
