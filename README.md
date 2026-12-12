@@ -1,4 +1,4 @@
-# Memorized Outcomes in Language Models: code and reproducibility
+# Reproducibility code: Memorized Outcomes in Language Models
 
 Code for the paper *Memorized Outcomes in Language Models: A Controlled Study of Lookahead Contamination
 Across the Pythia Scaling Suite* (Jerry Liang, CMSC 35200 Deep Learning Systems, University of Chicago, 2026).
